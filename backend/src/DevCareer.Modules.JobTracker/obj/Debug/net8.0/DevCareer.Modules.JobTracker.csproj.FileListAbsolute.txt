@@ -1,0 +1,15 @@
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/bin/Debug/net8.0/DevCareer.Modules.JobTracker.deps.json
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/bin/Debug/net8.0/DevCareer.Modules.JobTracker.dll
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/bin/Debug/net8.0/DevCareer.Modules.JobTracker.pdb
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/bin/Debug/net8.0/DevCareer.SharedKernel.dll
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/bin/Debug/net8.0/DevCareer.SharedKernel.pdb
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/obj/Debug/net8.0/DevCareer.Modules.JobTracker.csproj.AssemblyReference.cache
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/obj/Debug/net8.0/DevCareer.Modules.JobTracker.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/obj/Debug/net8.0/DevCareer.Modules.JobTracker.AssemblyInfoInputs.cache
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/obj/Debug/net8.0/DevCareer.Modules.JobTracker.AssemblyInfo.cs
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/obj/Debug/net8.0/DevCareer.Modules.JobTracker.csproj.CoreCompileInputs.cache
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/obj/Debug/net8.0/DevCaree.633696C8.Up2Date
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/obj/Debug/net8.0/DevCareer.Modules.JobTracker.dll
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/obj/Debug/net8.0/refint/DevCareer.Modules.JobTracker.dll
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/obj/Debug/net8.0/DevCareer.Modules.JobTracker.pdb
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Modules.JobTracker/obj/Debug/net8.0/ref/DevCareer.Modules.JobTracker.dll

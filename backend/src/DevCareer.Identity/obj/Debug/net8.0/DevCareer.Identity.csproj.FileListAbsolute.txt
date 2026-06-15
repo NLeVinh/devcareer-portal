@@ -1,0 +1,15 @@
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/bin/Debug/net8.0/DevCareer.Identity.deps.json
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/bin/Debug/net8.0/DevCareer.Identity.dll
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/bin/Debug/net8.0/DevCareer.Identity.pdb
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/bin/Debug/net8.0/DevCareer.SharedKernel.dll
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/bin/Debug/net8.0/DevCareer.SharedKernel.pdb
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/obj/Debug/net8.0/DevCareer.Identity.csproj.AssemblyReference.cache
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/obj/Debug/net8.0/DevCareer.Identity.GeneratedMSBuildEditorConfig.editorconfig
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/obj/Debug/net8.0/DevCareer.Identity.AssemblyInfoInputs.cache
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/obj/Debug/net8.0/DevCareer.Identity.AssemblyInfo.cs
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/obj/Debug/net8.0/DevCareer.Identity.csproj.CoreCompileInputs.cache
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/obj/Debug/net8.0/DevCaree.72692B39.Up2Date
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/obj/Debug/net8.0/DevCareer.Identity.dll
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/obj/Debug/net8.0/refint/DevCareer.Identity.dll
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/obj/Debug/net8.0/DevCareer.Identity.pdb
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Identity/obj/Debug/net8.0/ref/DevCareer.Identity.dll

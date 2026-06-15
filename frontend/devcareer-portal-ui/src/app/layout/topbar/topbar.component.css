@@ -1,0 +1,29 @@
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.topbar__label {
+  margin: 0 0 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  color: #b85c38;
+}
+
+.topbar h2 {
+  margin: 0;
+  color: #14213d;
+}
+
+.topbar__action {
+  text-decoration: none;
+  color: #14213d;
+  border: 1px solid rgba(20, 33, 61, 0.15);
+  padding: 0.8rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+}

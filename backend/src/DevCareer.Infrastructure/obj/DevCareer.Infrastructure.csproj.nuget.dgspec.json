@@ -1,0 +1,128 @@
+{
+  "format": 1,
+  "restore": {
+    "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Infrastructure/DevCareer.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Infrastructure/DevCareer.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Infrastructure/DevCareer.Infrastructure.csproj",
+        "projectName": "DevCareer.Infrastructure",
+        "projectPath": "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Infrastructure/DevCareer.Infrastructure.csproj",
+        "packagesPath": "/Users/vinyl/.nuget/packages/",
+        "outputPath": "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/vinyl/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.SharedKernel/DevCareer.SharedKernel.csproj": {
+                "projectPath": "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.SharedKernel/DevCareer.SharedKernel.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.411/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.SharedKernel/DevCareer.SharedKernel.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.SharedKernel/DevCareer.SharedKernel.csproj",
+        "projectName": "DevCareer.SharedKernel",
+        "projectPath": "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.SharedKernel/DevCareer.SharedKernel.csproj",
+        "packagesPath": "/Users/vinyl/.nuget/packages/",
+        "outputPath": "/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.SharedKernel/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/vinyl/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.411/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
