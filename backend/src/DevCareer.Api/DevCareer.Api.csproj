@@ -7,6 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
     <ProjectReference Include="..\DevCareer.Identity\DevCareer.Identity.csproj" />
     <ProjectReference Include="..\DevCareer.Modules.JobTracker\DevCareer.Modules.JobTracker.csproj" />
     <ProjectReference Include="..\DevCareer.Modules.Learning\DevCareer.Modules.Learning.csproj" />

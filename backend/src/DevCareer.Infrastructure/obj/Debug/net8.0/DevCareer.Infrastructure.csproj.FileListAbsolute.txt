@@ -13,3 +13,5 @@
 /Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Infrastructure/obj/Debug/net8.0/refint/DevCareer.Infrastructure.dll
 /Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Infrastructure/obj/Debug/net8.0/DevCareer.Infrastructure.pdb
 /Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Infrastructure/obj/Debug/net8.0/ref/DevCareer.Infrastructure.dll
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Infrastructure/bin/Debug/net8.0/DevCareer.Infrastructure.runtimeconfig.json
+/Volumes/D_Vinyl/Web_Proj/devcareer-portal/backend/src/DevCareer.Infrastructure/obj/Debug/net8.0/DevCareer.Infrastructure.genruntimeconfig.cache

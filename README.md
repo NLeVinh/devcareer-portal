@@ -87,7 +87,7 @@ Expected local URL:
 
 - This pass sets up repository structure only. Business modules, persistence, authentication flows, and feature pages are intentionally left as placeholders.
 - The backend includes module registration extension points so future work can be added without reshaping the solution.
-- Swagger/OpenAPI is intentionally deferred for a later feature pass so the initial scaffold stays dependency-light and buildable in this environment.
+- Swagger/OpenAPI is enabled for local development so API work can be exercised early without waiting for later feature work.
 - The frontend includes the requested `core`, `shared`, `features`, and `layout` folder structure with a basic portal shell and auth placeholders.
 
 ## Key Commands
